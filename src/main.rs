@@ -57,12 +57,14 @@ fn run(config: Config) -> Result<(), Box<dyn Error>> {
         Box::new(search(&config.query, &contents))
     };
 
-    let mut res = 0;
+    println!("hai");
+
+    // let mut res = 0;
     for _line in results {
         // println!("{}", line);
-        res += 1;
+        // res += 1;
     }
-    println!("{res}");
+    // println!("{res}");
     Ok(())
 }
 
